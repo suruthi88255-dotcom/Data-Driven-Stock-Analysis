@@ -1,0 +1,9 @@
+yfinance 
+pandas
+pyyaml
+nsepy
+yahoofinancials 
+matplotlib 
+seaborn
+scipy
+sqlalchemy mysql-connector-python
